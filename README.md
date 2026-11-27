@@ -45,9 +45,9 @@ systemPrompt.context（refreshContext 后取文本）
 
 ## 安装
 
-### 方式 A：Release 包（推荐）
+### 方式 ：压缩包（推荐）
 
-1. 从 [Releases](https://github.com/KRAZJ/dsh-biomimetic-memory/releases) 下载 `dsh-biomimetic-memory-1.6.8-dsh.577.1.zip`；
+1. 直接下载 `dsh-biomimetic-memory-1.6.8-dsh.577.1.zip`；
 2. 解压到任意目录；
 3. dsh → **Plugins → Add plugin** → 选择解压目录；
 4. 重启 dsh。
@@ -134,3 +134,5 @@ node --test --test-force-exit test/*.test.js   # 300 用例
 
 - `engine/` 来自 **QQ Agent Biomimetic Memory 1.6.8.577**（build `DEV227_WT_HANGAR_REPLICA_BETA1`，作者 甘城なつきのnachoneko）；上游许可原文见 [UPSTREAM-LICENSE.txt](./UPSTREAM-LICENSE.txt)，其再分发由权利人授权。
 - `lib/`（DSH 桥、工具、控制台、客户端）与移植适配为本项目新增。
+
+关于为什么我不想发源码，因为我懒～(∠・ω )⌒☆
