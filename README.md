@@ -52,25 +52,6 @@ systemPrompt.context（refreshContext 后取文本）
 3. dsh → **Plugins → Add plugin** → 选择解压目录；
 4. 重启 dsh。
 
-### 方式 B：源码目录
-
-```bash
-git clone https://github.com/KRAZJ/dsh-biomimetic-memory.git
-```
-
-在 dsh profile 的 `package.json` 中：
-
-```json
-{
-  "dependencies": { "dsh-biomimetic-memory": "link:D:/path/to/dsh-biomimetic-memory" },
-  "dsh": { "profile": { "bundles": ["...", "dsh-biomimetic-memory"] } }
-}
-```
-
-并在 profile 的 `node_modules` 建同名 junction/symlink，然后重启 dsh。
-
-> 桌面 profile 由 dsh 应用管理：升级/重装后如果 profile 被重写，需要重新把 bundle 加回去。
-
 ## 快速自检（3 分钟）
 
 | 检查 | 期望 |
