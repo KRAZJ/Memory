@@ -85,7 +85,7 @@ systemPrompt.context（refreshContext 后取文本）
 | `consolidateIntervalMin` | 10 | 后台巩固间隔（分钟） |
 | `autoTopicRecall` | true | 自动话题召回 |
 | `personaEvolution` | true | 人设成长 |
-| `migrateLegacySessionScopes` | false | 是否把旧 QQ 会话文件并入工作区（不保证同回合可检索） |
+| `migrateLegacySessionScopes` | false | 是否把旧会话文件并入工作区（不保证同回合可检索） |
 
 ## 数据与隐私
 
@@ -110,7 +110,6 @@ systemPrompt.context（refreshContext 后取文本）
 - 新工作区首次检索可能有一次 `degraded / full-rebuild-pending`，插件会自动 rebuild 并重试；
 - Embedding 未配置时为关键词/BM25 检索；
 - 成长判定异步执行，短命 headless 进程可能在完成前退出；
-- 旧 QQ Agent 会话数据默认不迁移；
 - 目标 dsh 0.2.2-rc.3，升级 dsh 后需回归 slot/console 路由。
 
 ## 目录结构
