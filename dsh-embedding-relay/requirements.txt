@@ -1,0 +1,2 @@
+# Local ONNX embedding relay only (semantic-relay.py uses the Python standard library)
+fastembed>=0.9,<1
